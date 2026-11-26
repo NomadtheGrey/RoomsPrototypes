@@ -17,12 +17,20 @@ Unity 4.x era, by the project's own evidence: UnityScript (`.js`) files —
 discontinued in 2018 — Visual Studio 2008-format solution files, and no
 `ProjectVersion.txt`, which this era of Unity didn't write.
 
-## What it appears to be
+## What it is
 
-Room prototypes with things in them to pick up: its own C# scripts at the
-Assets root — `Item.cs`, `PickUpItems.cs`, `PlayerInput.cs` — plus Models,
-Prefabs, one scene, and Unity's Standard Assets. Interior spaces, items,
-and the act of taking them: the room-and-junction line of experiments.
+Early scaffolding for picking things up in rooms — the detection half
+of the idea, honestly mid-sentence:
+
+- `PickUpItems.cs` watches its trigger volume and, when something
+  enters, raycasts forward to identify it, filling public debug fields
+  (`colliderGOName`, `colliderItemName`, `debugHelper`) so the author
+  could watch the detection work in the inspector.
+- `Item.cs` is the marker those items were meant to carry — currently
+  an empty template, and the pickup list in `PickUpItems` is declared
+  but never filled. The taking of the item was still to come.
+- Models, Prefabs, one scene (`Prototyping.unity`), and Unity's
+  Standard Assets round out the workbench.
 
 132 files, ~14 MB.
 
